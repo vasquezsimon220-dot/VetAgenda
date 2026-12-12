@@ -1,39 +1,64 @@
+
+# ==============================
 # Python
+# ==============================
 __pycache__/
 *.py[cod]
 *.pyo
 
+# ==============================
 # Entornos virtuales
+# ==============================
 venv/
 .venv/
 env/
 
+# ==============================
 # Variables de entorno y credenciales
+# ==============================
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+credentials/
+credentials.json
+secrets.json
 
+# ==============================
 # IDE
+# ==============================
 .vscode/
 .idea/
 
+# ==============================
 # Sistema operativo
+# ==============================
 .DS_Store
 Thumbs.db
 
+# ==============================
 # Logs
+# ==============================
 *.log
 
+# ==============================
 # Terraform
+# ==============================
 .terraform/
 *.tfstate
 *.tfstate.*
 *.tfvars
 *.tfvars.json
+*.tfplan
 crash.log
 
+# ==============================
 # AWS
+# ==============================
 .aws/
 
+# ==============================
 # Docker
+# ==============================
 docker-compose.override.yml
